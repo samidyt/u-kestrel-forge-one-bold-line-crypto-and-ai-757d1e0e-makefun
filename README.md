@@ -1,3 +1,7 @@
+[![make.fun · u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/samidyt/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e-makefun/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/samidyt/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e-makefun/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+
 # One Bold Line: Crypto and AI Predictions for 2027
 
 make.fun entry for competition `u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e`.
